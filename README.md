@@ -1,6 +1,7 @@
 # HackerRank - Third Semester Portfolio
 
-**Tharun Ramesh | R25EF295 | Semester 3 | Section F | Class 3F**
+**ravinndra | R25EF324
+| Semester 3 | Section F | Class 3F**
 
 Portfolio Building B25CS0311 - Activity 8, 7 November 2026.
 
